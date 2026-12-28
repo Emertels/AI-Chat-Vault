@@ -3,7 +3,7 @@
 <p align="center">
   <a href="CHANGELOG-PT-BR.md"><img src="https://img.shields.io/badge/Changelog-Portugu%C3%AAs%20(Brasil)-green?style=for-the-badge" alt="PT-BR"></a>
   <a href="CHANGELOG-EN.md"><img src="https://img.shields.io/badge/Changelog-English-blue?style=for-the-badge" alt="EN"></a>
-  <a href="README-EN.md"><img src="https://img.shields.io/badge/Back%20to-README-orange?style=for-the-badge" alt="README"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/Back%20to-README-orange?style=for-the-badge" alt="README"></a>
 </p>
 
 ---
